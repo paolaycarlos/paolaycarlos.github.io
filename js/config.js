@@ -180,7 +180,7 @@ const CONFIG = {
     { p: "¿Cómo llego al salón?", r: "El Salón de Fiestas Vaivén está sobre el Boulevard Bahía, rumbo a Calderitas. En la sección «El evento» está el botón para abrir la ubicación exacta en Google Maps." },
     { p: "¿Habrá estacionamiento?", r: "Sí. El salón cuenta con estacionamiento para invitados." },  // PENDIENTE: confirmar con el salón
     { p: "¿Pueden asistir niños?", r: "Cada invitación indica el número de lugares reservados. Les pedimos respetarlo, ya que la distribución de mesas está hecha con ese número." },
-    { p: "¿Hasta cuándo puedo confirmar?", r: "Hasta el 1 de diciembre de 2026. Después de esa fecha el formulario se cierra." },
+    { p: "¿Hasta cuándo puedo confirmar?", r: "Hasta el 12 de diciembre de 2026. Después de esa fecha el formulario se cierra." },
     { p: "Perdí mi enlace o mi código", r: "Escríbenos por WhatsApp y con gusto te lo compartimos de nuevo." },
     { p: "¿A quién contacto?", r: "A Carlos, por WhatsApp. El botón está en la sección de contacto." }
   ],
